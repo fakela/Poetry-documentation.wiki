@@ -1,4 +1,4 @@
-## Getting Started/Quick Start
+## Getting Started
 * [Installation](https://github.com/fakela/Poetry-documentation/wiki/Installation)
 * [Updating poetry]()
 * [Enable tab completion for Bash, Fish, or Zsh]()
