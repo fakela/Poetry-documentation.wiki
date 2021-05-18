@@ -1,0 +1,1 @@
+Updating Poetry to the latest stable version is as simple as calling the self update command.
