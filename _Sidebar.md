@@ -1,3 +1,3 @@
 * [Getting Started/Quick Start]()
-* [Installation]()
+* [Installation](https://github.com/fakela/Poetry-documentation/wiki/Installation)
 * [User guide]()
