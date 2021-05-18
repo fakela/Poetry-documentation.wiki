@@ -12,8 +12,7 @@ CHECK THE STATE OF YOUR DEPENDENCIES
 Track
 Having an insight into your project's dependencies is just one command away.
 
-Bower can manage components that contain HTML, CSS, JavaScript, fonts or even image files. Bower doesn’t concatenate or minify code or do anything else - it just installs the right versions of the packages you need and their dependencies.
-
-To get started, Bower works by fetching and installing packages from all over, taking care of hunting, finding, downloading, and saving the stuff you’re looking for. Bower keeps track of these packages in a manifest file, bower.json. How you use packages is up to you. Bower provides hooks to facilitate using packages in your tools and workflows.
-
-Bower is optimized for the front-end. If multiple packages depend on a package - jQuery for example - Bower will download jQuery just once. This is known as a flat dependency graph and it helps reduce page load.
+Assume your reader is an experienced Python developer who has developed and published Python
+packages to PyPi in the past using a standard toolchain, but they have never heard of Poetry before.
+You may assume they’re familiar with more common Python package management tools (e.g. Conda,
+virtualenv, pipenv, pip) as well as the steps involved in publishing a package to PyPI. 
