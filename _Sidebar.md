@@ -5,5 +5,6 @@
 
 ## Using Poetry
 * [Create a new project]()
-* 
+* [Create a virtual environment]()
+* [Installing Dependecies]()
 
