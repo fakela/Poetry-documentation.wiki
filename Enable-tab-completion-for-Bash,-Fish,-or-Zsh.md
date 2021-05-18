@@ -1,1 +1,0 @@
-Enable tab completion for Bash, Fish, or Zsh
