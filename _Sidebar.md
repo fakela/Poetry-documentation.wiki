@@ -11,5 +11,5 @@
 * [Activate virtual environment]()
 * [Install Dependecies]()
 
-Poetry CLI
+## Poetry CLI
 * [Managing dependencies in poetry]()
