@@ -13,6 +13,8 @@ Both Pip and Virtualenv were added to Python during the years when dependencies 
 
 Poetry is perhaps the most advanced dependency management option accessible in Python today. Poetry extends far past dependencies, with functionality such as generating. lock files, scaffolding projects, and a plethora of configuration choices, many of which are managed with a simple CLI.
 
+It is a tool for dependency management and packaging in Python. It allows you to declare the libraries your project depends on and it will manage (install/update) them for you.
+
 ## Use Cases
 Poetry simplifies and automates the method of managing a Python project via its CLI and a single configuration file. With poetry, you can
 
