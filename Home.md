@@ -7,7 +7,7 @@
 
 ## Introduction
 
-Python has a plethora of virtual environment choices. `Virtualenv`, `Pipenv`, `Conda`, and `Poetry` also strive to maintain Python libraries project-specific, and they all succeed admirably. 
+Python has a plethora of virtual environment choices. `Virtualenv`, `Pipenv`, `Conda`, and `Poetry` all strive to maintain Python libraries project-specific, and they all succeed admirably. 
 
 Both Pip and Virtualenv were added to Python during the years when dependencies were installed manually into a device folder. At the moment, the idea of isolating packages on a per-project basis was quite new. 
 
