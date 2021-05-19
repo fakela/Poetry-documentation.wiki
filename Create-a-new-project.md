@@ -34,3 +34,9 @@ pytest = "^5.2"
 requires = ["poetry>=1.0.0"]
 build-backend = "poetry.masonry.api"
 ```
+
+Here we have four sections defined:
+* The first section defines all metadata not related to dependency packages like name, version, etc..
+* The second section defines all the dependencies needed for the project.
+* The third section defines all development dependencies not necessary to build the project, but to perfom other actions like testing, building, documentation, etc. Dev dependencies are packages that contributing developers should download to iterate on this project.
+* The fourth section defines a build system. This is section is usually not touched unless you upgrade your version of Poetry.
