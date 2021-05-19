@@ -13,5 +13,5 @@ To get started with installing poetry I assume we have python 3 installed. Havin
 To install Poetry on Windows, open a PowerShell window and then copy this:
 
 ```
-   (Invoke-WebRequest -Uri https://raw.githubusercontent.com/python-poetry/poetry/master/get-poetry.py -UseBasicParsing).Content | python -
+(Invoke-WebRequest -Uri https://raw.githubusercontent.com/python-poetry/poetry/master/get-poetry.py -UseBasicParsing).Content | python -
 ```
