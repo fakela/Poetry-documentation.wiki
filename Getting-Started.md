@@ -1,7 +1,7 @@
 ## Getting Started
 
 * [Installing Poetry on Windows](#installing-poetry-on-windows)
-* [Installing Poetry on OSX/Unix](#installing-poertry-on-osx/linux)
+* [Installing Poetry on OSX/Unix](#installing-poetry-on-osx/linux)
 
 
 
