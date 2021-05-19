@@ -19,6 +19,6 @@ Poetry simplifies and automates the method of managing a Python project via its 
 * Create, manage and package python project
 * Manage virtual environments for the project.
 * Publish and build packages at ease.
-* Install and manage dependencies for your project.
+* Install and manage dependencies and versions for your project.
 
 
