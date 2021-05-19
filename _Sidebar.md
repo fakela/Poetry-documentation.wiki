@@ -1,5 +1,5 @@
 * [Introduction]()
-* [Use Cases]()
+* [Use Cases](https://github.com/fakela/Poetry-documentation/wiki#use-case)
 
 ## Getting Started
 * [Installing Poetry on Windows](https://github.com/fakela/Poetry-documentation/wiki/Installation)
