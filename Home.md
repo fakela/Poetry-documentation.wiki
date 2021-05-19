@@ -1,5 +1,5 @@
-1. [Introduction](introduction)
-1. [Use cases]()
+* [Introduction](#introduction)
+* [Use cases](#use-case)
 
 
 ## Introduction
@@ -8,4 +8,14 @@ Python has a plethora of virtual environment choices. `Virtualenv`, `Pipenv`, `C
 
 Both Pip and Virtualenv were added to Python during the years when dependencies were installed manually into a device folder. At the moment, the idea of isolating packages on a per-project basis was quite new. 
 
-Poetry is arguably the most advanced dependency management option accessible in Python today. Poetry extends far past dependencies, with functionality such as generating. lock files, scaffolding projects, and a plethora of configuration choices, many of which are managed with a simple CLI.
+Poetry is perhaps the most advanced dependency management option accessible in Python today. Poetry extends far past dependencies, with functionality such as generating. lock files, scaffolding projects, and a plethora of configuration choices, many of which are managed with a simple CLI.
+
+## Use Cases
+Poetry makes covering all bases of managing a Python project easy via its CLI and a single configuration file. With poetry, you can
+
+* Create, manage and package python project
+* Manage virtual environments for the project.
+* Publish and build packages at ease.
+* Install and manage dependencies for your project..
+
+
