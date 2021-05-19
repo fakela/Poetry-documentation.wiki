@@ -40,3 +40,10 @@ Here we have four sections defined:
 * The second section defines all the dependencies needed for the project.
 * The third section defines all development dependencies not necessary to build the project, but to perfom other actions like testing, building, documentation, etc. Dev dependencies are packages that contributing developers should download to iterate on this project.
 * The fourth section defines a build system. This is section is usually not touched unless you upgrade your version of Poetry.
+
+If you don’t like that poetry initializes a project for you or if you already have a project that you want to control with poetry, you can use the init command. You will get an interactive shell to configure your project.
+
+```
+cd pre-existing-project
+poetry init
+```
