@@ -8,8 +8,7 @@
 
 ## Using Poetry
 * [Creating a new project]()
-* [Activate virtual environment]()
-* [Install Dependecies]()
+
 
 ## Poetry CLI
 * [Managing dependencies in poetry]()
