@@ -1,3 +1,6 @@
+* [Introduction]()
+* [Use Cases]()
+
 ## Getting Started
 * [Installation](https://github.com/fakela/Poetry-documentation/wiki/Installation)
 * [Update poetry](https://github.com/fakela/Poetry-documentation/wiki/Updating-Poetry)
