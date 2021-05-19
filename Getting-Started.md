@@ -28,3 +28,9 @@ curl -sSL https://raw.githubusercontent.com/python-poetry/poetry/master/get-poet
 
 Make sure `$HOME/.poetry/bin` is in your PATH variable. In most cases, Poetry will modify your `~/.profile` to `source $HOME/.poetry/env`. Nevertheless, you can always configure your PATH the way you want. 
 
+
+**Note:** To confirm if your poetry was installed, run the following command
+
+ ```
+poetry --version
+ ```
