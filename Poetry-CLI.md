@@ -1,6 +1,7 @@
 ## Poetry CLI
 
-Poetry's command-line interface is very simple to use. It enables you to manage various configuration and package publishing features. With Poetry CLI you can: 
+Poetry's command-line interface is very simple to use. It has features that enable you to manage various configurations for your packages. With Poetry CLI you can: 
+
 * [Installing & Managing Dependencies](#installing--managing-dependencies)
 * [Configuring your packages](#configuring-your-packages)
 * [Executing Applications](#executing-applications)
