@@ -1,4 +1,4 @@
-* [Introduction]()
+* [Introduction](https://github.com/fakela/Poetry-documentation/wiki#introduction)
 * [Use Cases](https://github.com/fakela/Poetry-documentation/wiki#use-case)
 
 ## Getting Started
@@ -7,8 +7,11 @@
 
 
 ## Using Poetry
-* [Creating a new project]()
+* [Creating a new project](https://github.com/fakela/Poetry-documentation/wiki/Creating-a-new-project)
 
 
 ## Poetry CLI
-* [Managing dependencies in poetry]()
+* [Installing & Managing Dependencies](https://github.com/fakela/Poetry-documentation/wiki/Poetry-CLI#installing--managing-dependencies)
+* [Configure your packages](https://github.com/fakela/Poetry-documentation/wiki/Poetry-CLI#configure-your-packages)
+* [Executing Applications](https://github.com/fakela/Poetry-documentation/wiki/Poetry-CLI#executing-applications)
+* [Building and Publishing](https://github.com/fakela/Poetry-documentation/wiki/Poetry-CLI#building-and-publishing)
