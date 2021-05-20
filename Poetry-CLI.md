@@ -4,7 +4,7 @@ Poetry's command-line interface is very simple to use. It enables you to manage 
 * [Installing & Managing Dependencies](#installing--managing-dependencies)
 * [Configuring your packages](#configuring-your-packages)
 * [Executing Applications](#executing-applications)
-* [Building and Publishing[(#building-and-publishing)
+* [Building and Publishing](#building-and-publishing)
 
 ## Installing & Managing Dependencies
 
