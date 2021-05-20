@@ -7,7 +7,7 @@
 
 
 ## Using Poetry
-* [Creating a new project](https://github.com/fakela/Poetry-documentation/wiki/Creating-a-new-project)
+* [Creating a new project](https://github.com/fakela/Poetry-documentation/wiki/Using-Poetry#creating-a-new-project)
 
 
 ## Poetry CLI
