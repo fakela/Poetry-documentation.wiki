@@ -9,7 +9,7 @@
 
 Python has different options when it comes to virtual environment. `Virtualenv`, `Pipenv`, `Conda`, and `Poetry` all strive to maintain Python libraries, and they all succeed admirably. 
 
-Both Pip and Virtualenv were added to Python during the years when dependencies were installed manually into a device folder. At the moment, the idea of isolating packages on a per-project basis was quite new. 
+Both Pip and Virtualenv were added to Python during the years when dependencies were installed manually into a device folder. At that moment, the idea of isolating packages on a per-project basis was quite new. 
 
 Poetry is perhaps the most advanced dependency management option accessible in Python today. Poetry extends far past dependencies, with functionality such as generating. lock files, scaffolding projects, and a ton of configuration choices, many of which are managed with a simple CLI.
 
