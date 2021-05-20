@@ -18,7 +18,7 @@ Poetry's command-line interface is very simple to use. It has features that enab
 
 ## Configure your packages
 * **poetry config**: shows the paths of the current virtual environment, or environment variables.
-* **poetry show**: shows packages currently installed to the project, including dev-dependecies.
+* **poetry show**: shows packages currently installed to the project, including dev-dependency.
 * **poetry check**: Checks for errors in `pyproject.toml`.
 
 
