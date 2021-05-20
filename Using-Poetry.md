@@ -1,3 +1,5 @@
+## Creating a new project
+
 Let’s create a new project using poetry. Poetry has a CLI you can run on your terminal, which allows us to create and configure Python projects easily. To get started copy and paste the following command on your terminal.
 
 ```
