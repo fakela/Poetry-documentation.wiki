@@ -1,5 +1,4 @@
-# Poetry Documentation Writing Test for Flox on Github Wiki
-
+# Poetry
 
 * [Introduction](#introduction)
 * [Use cases](#use-case)
